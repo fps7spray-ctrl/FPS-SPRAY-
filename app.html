@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FPS SPRAY - Professional gaming video editing and creative content solutions. High-quality montages, thumbnails, and cinematic edits for gamers and creators.">
+    <meta name="keywords" content="video editing, gaming montages, creative editing, FPS games, content creation">
+    <meta name="author" content="FPS SPRAY">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="FPS SPRAY - Professional Video Editing">
+    <meta property="og:description" content="Transform your gaming content with professional editing services">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#00FFFF">
+    <title>FPS SPRAY - Professional Gaming Video Editing Services</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth.js"></script>
+</head>
+<body>
+    <nav>
+        <a class="logo" onclick="navigateTo('home')">
+            <box-icon name='game' type='solid' color='#00FFFF' ></box-icon>FPS SPRAY<span>!</span>
+        </a>
+        <div class="menuToggle" onclick="toggleMenu()"></div>
+        <ul class="navigation">
+            <li><a onclick="navigateTo('home'); toggleMenu()">Home</a></li>
+            <li><a onclick="scrollToId('about'); toggleMenu()">About</a></li>
+            <li><a onclick="navigateTo('shop'); toggleMenu()">Shop</a></li>
+            <li><a onclick="scrollToId('merchandise'); toggleMenu()">Merchandise</a></li>
+            <li><a onclick="scrollToId('contact'); toggleMenu()">Contact</a></li>
+            <li><a onclick="navigateTo('login')" class="nav-auth">Login</a></li>
+            <li><a onclick="navigateTo('register')" class="nav-auth">Register</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <div id="homePage" class="page active">
+        <section class="banner" id="banner">
+            <div class="content">
+                <h2>High-Quality Editing That Brings Your Vision To Life</h2>
+                <p>BY RIZPIE AND SHENZ</p>
+                <div id="section10" class="demo">
+                    <a onclick="scrollToId('about')"><span></span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="row" data-aos="zoom-out-down">
+                <div class="col50">
+                    <h2 class="title-text"><lord-icon src="https://cdn.lordicon.com/nocovwne.json" trigger="loop" colors="primary:#00ffff,secondary:#ffffff" stroke="66" style="width: 50px;height: 50px;margin-top: -10px;"></lord-icon>About <span>Us</span></h2>
+                    <p>FPS SPRAY is a dedicated creative editing studio specializing in high-quality visual content for gamers, content creators, and digital brands. We provide professional editing services through structured contracts, ensuring reliability, consistency, and premium output for every client. Alongside our paid services, we also offer select free edits to support emerging creators and strengthen the creative community.
+
+Our core focus is transforming raw gameplay and media into polished, high-impact visuals that capture attention and elevate online presence. From FPS gaming montages and cinematic edits to short-form content, reels, thumbnails, and promotional visuals, FPS SPRAY combines technical precision with creative storytelling.
+
+We operate with a client-first approach, maintaining clear communication, defined timelines, and professional workflows. Every project—large or small—is handled with the same level of detail, performance optimization, and visual consistency. Our editing style emphasizes clean transitions, synced effects, smooth pacing, and modern aesthetics that match today's fast-moving digital platforms.
+
+<strong>What We Offer:</strong> Professional Edit Contracts, Paid Premium Edits, Free Edits, FPS Gaming Montages, Cinematic Edits, Short-Form Content, Thumbnails & Visual Assets
+
+<strong>Our Vision:</strong> FPS SPRAY aims to become a trusted editing partner for creators who value consistency, speed, and professional standards.</p>
+                </div>
+                <div class="col50">
+                    <div class="imgBx">
+                        <img src="media/ab.jpg" alt="About FPS SPRAY">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="games" class="game">
+            <div class="title">
+                <lord-icon src="https://cdn.lordicon.com/ibgjiwvi.json" trigger="loop" colors="primary:#00ffff,secondary:#ffffff" style="width: 50px;height: 50px;"></lord-icon>
+                <h2 class="title-text"><span>G</span>ames</h2>
+                <p>Featured games we specialize in editing</p>
+            </div>
+            <div class="content">
+                <div class="box" data-aos="flip-left">
+                    <div class="imgBx"><img src="media/games/bgmi.jpg" alt="BGMI"></div>
+                    <div class="text"><h3>Battlegrounds Mobile India</h3></div>
+                </div>
+                <div class="box" data-aos="flip-right">
+                    <div class="imgBx"><img src="media/games/cod.jpg" alt="COD"></div>
+                    <div class="text"><h3>Call Of Duty: Mobile</h3></div>
+                </div>
+                <div class="box" data-aos="flip-left">
+                    <div class="imgBx"><img src="media/games/minecraft.jpg" alt="Minecraft"></div>
+                    <div class="text"><h3>Minecraft</h3></div>
+                </div>
+                <div class="box" data-aos="flip-right">
+                    <div class="imgBx"><img src="media/games/lords.png" alt="Lords Mobile"></div>
+                    <div class="text"><h3>Lords Mobile</h3></div>
+                </div>
+                <div class="box" data-aos="flip-left">
+                    <div class="imgBx"><img src="media/games/pokemon.jpg" alt="Pokemon"></div>
+                    <div class="text"><h3>Pokemon Unite</h3></div>
+                </div>
+                <div class="box" data-aos="flip-right">
+                    <div class="imgBx"><img src="media/games/freefire.jpg" alt="Free Fire"></div>
+                    <div class="text"><h3>Garena Free Fire</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="merchandise" id="merchandise">
+            <div class="title">
+                <lord-icon src="https://cdn.lordicon.com/ippkhukl.json" trigger="loop" colors="primary:#00ffff,secondary:#ffffff" style="width: 50px;height: 50px;"></lord-icon>
+                <h2 class="title-text">Gaming <span>Merchandise</span></h2>
+                <p>Exclusive FPS SPRAY branded products</p>
+            </div>
+            <div class="content">
+                <div class="box box-1" data-aos="zoom-out-down">
+                    <div class="imgBx"><img src="media/merchandise/streak-hoodie.jpg" alt="Hoodies"></div>
+                    <div class="text">
+                        <h3>Hoodies</h3>
+                        <p>Premium quality gaming hoodies with exclusive FPS SPRAY designs. Comfortable, stylish, and perfect for gamers.</p>
+                    </div>
+                    <a onclick="navigateTo('shop')" class="know">Know More</a>
+                </div>
+                <div class="box box-2" data-aos="zoom-out-down">
+                    <div class="imgBx"><img src="media/merchandise/mask.jpg" alt="Masks"></div>
+                    <div class="text">
+                        <h3>Masks</h3>
+                        <p>Limited edition gaming masks. High quality, breathable, and featuring our iconic logo.</p>
+                    </div>
+                    <a onclick="navigateTo('shop')" class="know">Know More</a>
+                </div>
+                <div class="box box-3" data-aos="zoom-out-down">
+                    <div class="imgBx"><img src="media/merchandise/mobile-collabs.jpg" alt="T-shirts"></div>
+                    <div class="text">
+                        <h3>T-shirts</h3>
+                        <p>Exclusive collaboration t-shirts. Perfect for showcasing your gaming passion and supporting FPS SPRAY.</p>
+                    </div>
+                    <a onclick="navigateTo('shop')" class="know">Know More</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="content">
+                <div class="text">
+                    <h3>Send Us A Message</h3>
+                    <p>Have a question or project in mind? Contact us and we'll get back to you as soon as possible!</p>
+                </div>
+                <div class="contactForm">
+                    <form id="contactForm">
+                        <div class="row100">
+                            <div class="inputBox50">
+                                <input type="text" name="fullname" id="contactName" placeholder="Full Name" required>
+                            </div>
+                            <div class="inputBox50">
+                                <input type="email" name="email" id="contactEmail" placeholder="Email Address" required>
+                            </div>
+                        </div>
+                        <div class="row100">
+                            <div class="inputBox100">
+                                <textarea name="message" id="contactMessage" placeholder="Message" required></textarea>
+                            </div>
+                        </div>
+                        <div class="row100">
+                            <div class="inputBox100">
+                                <input type="submit" value="Send">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="social">
+                    <li><a href="https://www.linkedin.com/in/smruti-ranjan-nayak/" target="_blank"><img src="media/icon/linkedin.png" alt="LinkedIn"></a></li>
+                    <li><a href="https://www.instagram.com/fpsspray/" target="_blank"><img src="media/icon/instagram.png" alt="Instagram"></a></li>
+                    <li><a href="#"><img src="media/icon/facebook.png" alt="Facebook"></a></li>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq" id="faq">
+            <div class="title">
+                <lord-icon src="https://cdn.lordicon.com/ihyaooze.json" trigger="loop" colors="primary:#00ffff,secondary:#ffffff" style="width: 50px;height: 50px;"></lord-icon>
+                <h2 class="title-text">Frequently Asked <span>Questions</span></h2>
+                <p>Find answers to common questions about our services</p>
+            </div>
+            <div class="faq-content">
+                <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><h4>What editing services do you offer?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p>We offer FPS gaming montages, cinematic edits, short-form content, thumbnails, overlays, and custom edit contracts.</p></div></div>
+                <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><h4>How long does it take to edit a video?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p>Turnaround time depends on project complexity. Standard edits: 4-9 working days. Custom contracts may have different timelines.</p></div></div>
+                <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><h4>Can I request custom editing styles?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p>Absolutely! We customize our editing approach based on your brand identity and preferences. Contact us to discuss your specific requirements.</p></div></div>
+                <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><h4>What are your payment methods?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p>Orders are placed through Instagram DMs (@fpsspray). We accept various payment methods. Contact us for custom contract arrangements.</p></div></div>
+                <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><h4>Do you offer free edits?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p>Yes! We offer free edits to selected emerging creators. Reach out on Instagram and we'll review your request.</p></div></div>
+                <div class="faq-item"><div class="faq-question" onclick="toggleFAQ(this)"><h4>What about refunds?</h4><span class="faq-icon">+</span></div><div class="faq-answer"><p>All sales are final. However, if unhappy with the final product, contact us within 48 hours and we'll make revisions.</p></div></div>
+            </div>
+        </section>
+
+        <section class="testimonials" id="testimonials">
+            <div class="title">
+                <lord-icon src="https://cdn.lordicon.com/tznbhlbx.json" trigger="loop" colors="primary:#00ffff,secondary:#ffffff" style="width: 50px;height: 50px;"></lord-icon>
+                <h2 class="title-text">What Our Clients <span>Say</span></h2>
+                <p>Trusted by creators and brands worldwide</p>
+            </div>
+            <div class="testimonials-content">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"FPS SPRAY transformed my gaming videos into cinematic masterpieces! Professional quality with incredible turnaround time."</p>
+                    <div class="testimonial-author"><div class="author-info"><h4>Akshay Pro</h4><p>Gaming Creator</p></div></div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Working with FPS SPRAY has been amazing. Their creative style matches our brand perfectly and engagement increased significantly."</p>
+                    <div class="testimonial-author"><div class="author-info"><h4>Sarah Khan</h4><p>Digital Marketing Manager</p></div></div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"The attention to detail is unmatched. Every video comes back perfectly edited with smooth transitions and crisp effects."</p>
+                    <div class="testimonial-author"><div class="author-info"><h4>RaidenGamer</h4><p>Twitch Streamer</p></div></div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Exceptional service from start to finish. The team understood my vision and delivered exactly what I needed. Highly recommended!"</p>
+                    <div class="testimonial-author"><div class="author-info"><h4>Priya Verma</h4><p>YouTuber</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        <button onclick="scrollToTop()" class="back-to-top" id="backToTopBtn" title="Go to top">
+            <box-icon name='up-arrow-circle' type='solid' color='#00FFFF'></box-icon>
+        </button>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FPS SPRAY</h3>
+                    <p>Professional video editing and creative content solutions for gamers and creators.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/fpsspray" target="_blank"><img src="media/icon/instagram.png" alt="Instagram"></a>
+                        <a href="https://www.linkedin.com/in/smruti-ranjan-nayak/" target="_blank"><img src="media/icon/linkedin.png" alt="LinkedIn"></a>
+                        <a href="#"><img src="media/icon/facebook.png" alt="Facebook"></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a onclick="navigateTo('home')">Home</a></li>
+                        <li><a onclick="scrollToId('about')">About Us</a></li>
+                        <li><a onclick="navigateTo('shop')">Shop</a></li>
+                        <li><a onclick="scrollToId('merchandise')">Merchandise</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a onclick="navigateTo('shop')">Editing Packages</a></li>
+                        <li><a onclick="scrollToId('contact')">Contact Us</a></li>
+                        <li><a onclick="navigateTo('privacy')">Privacy Policy</a></li>
+                        <li><a onclick="navigateTo('terms')">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get updates on new services</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FPS SPRAY. All rights reserved. | <a onclick="navigateTo('privacy')">Privacy Policy</a> | <a onclick="navigateTo('terms')">Terms of Service</a></p>
+                <p>Made with ❤️ by <a href="#">RIYAD</a></p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- SHOP PAGE -->
+    <div id="shopPage" class="page">
+        <section class="shop">
+            <div class="title">
+                <h2>Gaming <span>Shop</span></h2>
+                <p>Premium editing packages and merchandise</p>
+            </div>
+            <div class="shop-container">
+                <div class="shop-card">
+                    <div class="shop-image"><img src="media/products/product1.jpg" alt="Product 1"></div>
+                    <div class="shop-info">
+                        <h3>Professional Montage Edit</h3>
+                        <p>High-quality FPS gaming montage with professional effects, transitions, and color grading.</p>
+                        <div class="shop-footer">
+                            <div class="price-section">
+                                <span class="discount-price">$50</span>
+                                <span class="discount-badge">Pro</span>
+                            </div>
+                            <button class="order-btn" onclick="openOrderModal('Professional Montage Edit', 50)">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="shop-card">
+                    <div class="shop-image"><img src="media/products/product2.jpg" alt="Product 2"></div>
+                    <div class="shop-info">
+                        <h3>Cinematic Story Edit</h3>
+                        <p>Narrative-driven cinematic edit with dramatic effects, cinematic color grading, and storytelling.</p>
+                        <div class="shop-footer">
+                            <div class="price-section">
+                                <span class="discount-price">$75</span>
+                                <span class="discount-badge">Premium</span>
+                            </div>
+                            <button class="order-btn" onclick="openOrderModal('Cinematic Story Edit', 75)">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="shop-card">
+                    <div class="shop-image"><img src="media/products/product3.jpg" alt="Product 3"></div>
+                    <div class="shop-info">
+                        <h3>Short-Form Content Pack</h3>
+                        <p>3 edited short-form videos (Reels, Shorts, TikToks) optimized for social media platforms.</p>
+                        <div class="shop-footer">
+                            <div class="price-section">
+                                <span class="discount-price">$60</span>
+                                <span class="discount-badge">Popular</span>
+                            </div>
+                            <button class="order-btn" onclick="openOrderModal('Short-Form Content Pack', 60)">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="shop-card">
+                    <div class="shop-image"><img src="media/products/product4.jpg" alt="Product 4"></div>
+                    <div class="shop-info">
+                        <h3>Thumbnail Design Pack</h3>
+                        <p>5 custom YouTube thumbnail designs with eye-catching graphics and professional design.</p>
+                        <div class="shop-footer">
+                            <div class="price-section">
+                                <span class="discount-price">$35</span>
+                                <span class="discount-badge">Starter</span>
+                            </div>
+                            <button class="order-btn" onclick="openOrderModal('Thumbnail Design Pack', 35)">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="shop-card">
+                    <div class="shop-image"><img src="media/products/product5.jpg" alt="Product 5"></div>
+                    <div class="shop-info">
+                        <h3>Custom Monthly Contract</h3>
+                        <p>Unlimited editing support with priority customer service. Perfect for content creators needing consistent output.</p>
+                        <div class="shop-footer">
+                            <div class="price-section">
+                                <span class="discount-price">$300+</span>
+                                <span class="discount-badge">Custom</span>
+                            </div>
+                            <button class="order-btn" onclick="openOrderModal('Custom Monthly Contract', 300)">Contact Us</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="shop-card">
+                    <div class="shop-image"><img src="media/products/product6.jpg" alt="Product 6"></div>
+                    <div class="shop-info">
+                        <h3>Overlay & Assets Pack</h3>
+                        <p>20 custom overlays, transitions, and lower-thirds templates for streaming and video editing.</p>
+                        <div class="shop-footer">
+                            <div class="price-section">
+                                <span class="discount-price">$45</span>
+                                <span class="discount-badge">Bundle</span>
+                            </div>
+                            <button class="order-btn" onclick="openOrderModal('Overlay & Assets Pack', 45)">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FPS SPRAY</h3>
+                    <p>Professional video editing and creative content solutions.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a onclick="navigateTo('home')">Home</a></li>
+                        <li><a onclick="navigateTo('privacy')">Privacy</a></li>
+                        <li><a onclick="navigateTo('terms')">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FPS SPRAY. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- LOGIN PAGE -->
+    <div id="loginPage" class="page">
+        <section class="login-section">
+            <div class="login-container">
+                <div class="login-card">
+                    <h1>FPS SPRAY</h1>
+                    <h2>Welcome Back</h2>
+                    <p>Sign in with your account</p>
+                    <div class="divider"><span>OR</span></div>
+                    <form id="emailLoginForm" class="login-form">
+                        <div class="form-group">
+                            <label for="loginEmail">Email Address</label>
+                            <input type="email" id="loginEmail" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="loginPassword">Password</label>
+                            <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                        </div>
+                        <button type="submit" class="login-btn">Sign In</button>
+                    </form>
+                    <p class="signup-link">Don't have an account? <a onclick="navigateTo('register')">Create one</a></p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- REGISTER PAGE -->
+    <div id="registerPage" class="page">
+        <section class="login-section">
+            <div class="login-container">
+                <div class="login-card">
+                    <h1>FPS SPRAY</h1>
+                    <h2>Create Account</h2>
+                    <p>Join our community of creators</p>
+                    <div class="divider"><span>OR</span></div>
+                    <form id="registerForm" class="login-form">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="regEmail">Email Address</label>
+                            <input type="email" id="regEmail" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="regPassword">Password</label>
+                            <input type="password" id="regPassword" placeholder="Min 8 characters" required minlength="8">
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+                        </div>
+                        <button type="submit" class="login-btn">Create Account</button>
+                    </form>
+                    <p class="signup-link">Already have an account? <a onclick="navigateTo('login')">Sign in</a></p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- PRIVACY PAGE -->
+    <div id="privacyPage" class="page">
+        <div class="policy-page">
+            <div class="policy-page-container">
+                <h1>Privacy Policy</h1>
+                <p class="last-updated">Last updated: January 2026</p>
+                <div class="policy-content">
+                    <h2>1. Introduction</h2>
+                    <p>FPS SPRAY ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website.</p>
+                    
+                    <h2>2. Information We Collect</h2>
+                    <p>We may collect information about you in a variety of ways. The information we may collect on our site includes:</p>
+                    <ul>
+                        <li>Personal Data: Personally identifiable information, such as your name, shipping address, email address, and telephone number</li>
+                        <li>Financial Data: Financial information, such as data related to your payment method (e.g., valid credit card number, card brand, expiration date)</li>
+                        <li>Data From Social Networks: User information from social networks, including your name, your social network profile, list of friends, and any other information that your privacy settings on the social network allows us to access</li>
+                        <li>Mobile Device Data: Device information, such as your mobile device ID, model, and manufacturer</li>
+                        <li>Third-Party Data: Information from third parties, including but not limited to result returned from background checks, public records, and other third parties</li>
+                    </ul>
+                    
+                    <h2>3. Use of Your Information</h2>
+                    <p>Having accurate information about you permits us to provide you with a smooth, efficient, and customized experience. Specifically, we may use information collected about you via our site to:</p>
+                    <ul>
+                        <li>Generate a personal profile about you so that future visits to our site will be personalized as possible</li>
+                        <li>Increase the efficiency and operation of our site</li>
+                        <li>Perform marketing, promotional, and advertising activities</li>
+                        <li>Process your transactions and send related information to you</li>
+                        <li>Fulfill and manage purchases, orders, payments, and other transactions related to our site</li>
+                    </ul>
+                    
+                    <h2>4. Disclosure of Your Information</h2>
+                    <p>We may share information we have collected about you in certain situations:</p>
+                    <ul>
+                        <li>By Law or to Protect Rights: If we believe the release of information is necessary to comply with the law</li>
+                        <li>Third-Party Service Providers: We may share your information with third-party service providers who perform services for us</li>
+                        <li>Marketing Communications: With your consent, we may share your information with marketing partners for promotional purposes</li>
+                    </ul>
+                    
+                    <h2>5. Security of Your Information</h2>
+                    <p>We use administrative, technical, and physical security measures to help protect your personal information. While we have taken reasonable steps to secure the personal information you provide to us, please be aware that despite our efforts, no security measures are perfect or impenetrable.</p>
+                    
+                    <h2>6. Contact Us</h2>
+                    <p>If you have questions or comments about this Privacy Policy, please contact us at: privacy@fpsspray.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TERMS PAGE -->
+    <div id="termsPage" class="page">
+        <div class="policy-page">
+            <div class="policy-page-container">
+                <h1>Terms and Conditions</h1>
+                <p class="last-updated">Last updated: January 2026</p>
+                <div class="policy-content">
+                    <h2>1. Agreement to Terms</h2>
+                    <p>By accessing and using this website, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to abide by the above, please do not use this service.</p>
+                    
+                    <h2>2. Use License</h2>
+                    <p>Permission is granted to temporarily download one copy of the materials (information or software) on FPS SPRAY's website for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title, and under this license you may not:</p>
+                    <ul>
+                        <li>Modify or copy the materials</li>
+                        <li>Use the materials for any commercial purpose or for any public display</li>
+                        <li>Attempt to decompile or reverse engineer any software contained on the website</li>
+                        <li>Remove any copyright or other proprietary notations from the materials</li>
+                        <li>Transfer the materials to another person or "mirror" the materials on any other server</li>
+                    </ul>
+                    
+                    <h2>3. Disclaimer</h2>
+                    <p>The materials on FPS SPRAY's website are provided on an 'as is' basis. FPS SPRAY makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.</p>
+                    
+                    <h2>4. Limitations</h2>
+                    <p>In no event shall FPS SPRAY or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use the materials on FPS SPRAY's website.</p>
+                    
+                    <h2>5. Accuracy of Materials</h2>
+                    <p>The materials appearing on FPS SPRAY's website could include technical, typographical, or photographic errors. FPS SPRAY does not warrant that any of the materials on its website are accurate, complete, or current. FPS SPRAY may make changes to the materials contained on its website at any time without notice.</p>
+                    
+                    <h2>6. Links</h2>
+                    <p>FPS SPRAY has not reviewed all of the sites linked to its website and is not responsible for the contents of any such linked site. The inclusion of any link does not imply endorsement by FPS SPRAY of the site. Use of any such linked website is at the user's own risk.</p>
+                    
+                    <h2>7. Modifications</h2>
+                    <p>FPS SPRAY may revise these terms of service for its website at any time without notice. By using this website, you are agreeing to be bound by the then current version of these terms of service.</p>
+                    
+                    <h2>8. Governing Law</h2>
+                    <p>These terms and conditions are governed by and construed in accordance with the laws of your jurisdiction, and you irrevocably submit to the exclusive jurisdiction of the courts in that location.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ORDER MODAL -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeOrderModal()">&times;</span>
+            <h2 id="modalProductName">Product Name</h2>
+            <p>Price: $<span id="modalPrice">0</span></p>
+            <div class="message-box">
+                <p>To place your order, please contact us via Instagram or copy the message below to send to us.</p>
+                <textarea id="messageText" readonly></textarea>
+                <button class="copy-btn" onclick="copyToClipboard()">Copy Message</button>
+                <a href="https://instagram.com/fpsspray" target="_blank" class="dm-btn">📱 Send via Instagram</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/boxicons@2.1.1/dist/boxicons.js"></script>
+    <script src="https://cdn.lordicon.com/libs/mssddfmo/lord-icon-2.1.0.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+    <script>
+        // Firebase Configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyD8Eyx8GiEVxMuADYSiJCG0-d0J4FIexiE",
+            authDomain: "fps-spray-e7d9b.firebaseapp.com",
+            projectId: "fps-spray-e7d9b",
+            storageBucket: "fps-spray-e7d9b.firebasestorage.app",
+            messagingSenderId: "217705837444",
+            appId: "1:217705837444:web:b56d58a3c78c8d14f7a3d1"
+        };
+
+        firebase.initializeApp(firebaseConfig);
+        const auth = firebase.auth();
+        const db = firebase.firestore();
+
+        // PAGE NAVIGATION
+        function navigateTo(page) {
+            document.querySelectorAll('.page').forEach(el => el.classList.remove('active'));
+            document.getElementById(page + 'Page').classList.add('active');
+            window.scrollTo(0, 0);
+            toggleMenu();
+        }
+
+        function scrollToId(id) {
+            const element = document.getElementById(id);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+                toggleMenu();
+            }
+        }
+
+        function toggleMenu() {
+            const menuToggle = document.querySelector('.menuToggle');
+            const navigation = document.querySelector('.navigation');
+            menuToggle.classList.toggle('active');
+            navigation.classList.toggle('active');
+        }
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Sticky navbar
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('nav');
+            header.classList.toggle("sticky", window.scrollY > 0);
+            
+            const backToTopBtn = document.getElementById('backToTopBtn');
+            backToTopBtn.style.display = window.scrollY > 300 ? 'block' : 'none';
+        });
+
+        // Newsletter
+        document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for subscribing!');
+            this.reset();
+        });
+
+        // FAQ Toggle
+        function toggleFAQ(element) {
+            const faqItem = element.parentElement;
+            faqItem.classList.toggle('active');
+            document.querySelectorAll('.faq-item.active').forEach(item => {
+                if (item !== faqItem) item.classList.remove('active');
+            });
+        }
+
+        // Contact Form
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('contactName').value;
+            const email = document.getElementById('contactEmail').value;
+            const message = document.getElementById('contactMessage').value;
+            
+            const storedMessages = JSON.parse(localStorage.getItem('visitorMessages') || '[]');
+            storedMessages.unshift({ name, email, message, timestamp: new Date().toISOString() });
+            localStorage.setItem('visitorMessages', JSON.stringify(storedMessages));
+            
+            alert('Thank you! Your message has been sent.');
+            this.reset();
+        });
+
+        // Order Modal
+        function openOrderModal(productName, price) {
+            const modal = document.getElementById('orderModal');
+            document.getElementById('modalProductName').textContent = productName;
+            document.getElementById('modalPrice').textContent = price;
+            document.getElementById('messageText').value = `Hello! I'd like to order: ${productName} ($${price})`;
+            modal.style.display = 'block';
+        }
+
+        function closeOrderModal() {
+            document.getElementById('orderModal').style.display = 'none';
+        }
+
+        function copyToClipboard() {
+            const textarea = document.getElementById('messageText');
+            textarea.select();
+            document.execCommand('copy');
+            alert('Message copied! You can now paste it on Instagram DM.');
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('orderModal');
+            if (event.target == modal) modal.style.display = 'none';
+        }
+
+        // AOS Animation
+        AOS.init({ offset: 300, duration: 2000 });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
