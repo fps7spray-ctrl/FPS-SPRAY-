@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - FPS SPRAY</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <box-icon name='game' type='solid' color='#00FFFF'></box-icon>Game<span>/></span>
+        </a>
+        <div class="menuToggle" onclick="toggleMenu()"></div>
+        <ul class="navigation">
+            <li><a href="index.html" onclick="toggleMenu()">Home</a></li>
+            <li><a href="shop.html" onclick="toggleMenu()">Shop</a></li>
+            <li><a href="#profile" onclick="toggleMenu()">Profile</a></li>
+            <li><a href="#orders" onclick="toggleMenu()">Orders</a></li>
+            <li><a onclick="logout()" style="cursor: pointer; color: #00FFFF;">Logout</a></li>
+        </ul>
+    </nav>
+
+    <section class="dashboard">
+        <div class="dashboard-container">
+            <!-- Profile Card -->
+            <div class="profile-card" id="profileCard">
+                <div class="profile-header">
+                    <img id="userPicture" src="" alt="User Profile" class="profile-pic">
+                    <div class="profile-info">
+                        <h2 id="userName">User Name</h2>
+                        <p id="userEmail">user@email.com</p>
+                        <span id="loginProvider" class="provider-badge">Google</span>
+                    </div>
+                </div>
+                <button onclick="editProfile()" class="edit-btn">Edit Profile</button>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="stats-section">
+                <div class="stat-card">
+                    <h3>Orders</h3>
+                    <p class="stat-number">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Spent</h3>
+                    <p class="stat-number">$0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Wishlist</h3>
+                    <p class="stat-number">0</p>
+                </div>
+            </div>
+
+            <!-- Orders Section -->
+            <div class="orders-section" id="orders">
+                <h3>Your Orders</h3>
+                <div id="ordersList" class="orders-list">
+                    <p class="no-data">No orders yet. <a href="shop.html">Start shopping</a></p>
+                </div>
+            </div>
+
+            <!-- Account Settings -->
+            <div class="settings-section">
+                <h3>Account Settings</h3>
+                <button onclick="changePassword()" class="settings-btn">Change Password</button>
+                <button onclick="deleteAccount()" class="settings-btn danger">Delete Account</button>
+            </div>
+
+            <!-- Messages & Visitors Section -->
+            <div class="messages-section" id="messages">
+                <div class="messages-header">
+                    <h3>📧 Messages & Visitors</h3>
+                    <button onclick="clearAllMessages()" class="clear-btn">Clear All</button>
+                </div>
+                <div id="messagesList" class="messages-list">
+                    <p class="no-data">No messages yet</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Edit Profile Modal -->
+    <div id="editModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeEditModal()">&times;</span>
+            <h2>Edit Profile</h2>
+            <form id="editForm">
+                <div class="form-group">
+                    <label for="editName">Full Name</label>
+                    <input type="text" id="editName" required>
+                </div>
+                <div class="form-group">
+                    <label for="editEmail">Email</label>
+                    <input type="email" id="editEmail" required>
+                </div>
+                <button type="submit" class="login-btn">Save Changes</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button onclick="scrollToTop()" class="back-to-top" id="backToTopBtn" title="Go to top">
+        <box-icon name='up-arrow-circle' type='solid' color='#00FFFF'></box-icon>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>FPS SPRAY</h3>
+                <p>Professional video editing and creative content solutions for gamers and creators.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/fpsspray" target="_blank"><img src="media/icon/instagram.png" alt="Instagram"></a>
+                    <a href="https://www.linkedin.com/in/smruti-ranjan-nayak/" target="_blank"><img src="media/icon/linkedin.png" alt="LinkedIn"></a>
+                    <a href="#" target="_blank"><img src="media/icon/facebook.png" alt="Facebook"></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="index.html#merchandise">Merchandise</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="shop.html">Editing Packages</a></li>
+                    <li><a href="index.html#contact">Contact Us</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get updates on new services</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 FPS SPRAY. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+            <p>Made with ❤️ by <a href="#">RIYAD</a></p>
+        </div>
+    </footer>
+
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="https://unpkg.com/boxicons@2.1.1/dist/boxicons.js"></script>
+    <script src="https://cdn.lordicon.com/libs/mssddfmo/lord-icon-2.1.0.js"></script>
+    <script type="text/javascript">
+        window.addEventListener('load', function() {
+            const user = localStorage.getItem('user');
+            if (!user) {
+                window.location.href = 'login.html';
+                return;
+            }
+
+            const userData = JSON.parse(user);
+            document.getElementById('userName').textContent = userData.name || 'User';
+            document.getElementById('userEmail').textContent = userData.email;
+            document.getElementById('userPicture').src = userData.picture;
+            document.getElementById('loginProvider').textContent = userData.provider === 'google' ? '🔵 Google' : '📧 Email';
+            
+            // Populate edit form
+            document.getElementById('editName').value = userData.name;
+            document.getElementById('editEmail').value = userData.email;
+            
+            // Load messages if user is admin
+            loadMessages();
+        });
+
+        function toggleMenu() {
+            const nav = document.querySelector('.navigation');
+            nav.classList.toggle('active');
+        }
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        window.addEventListener('scroll', function() {
+            const backToTopBtn = document.getElementById('backToTopBtn');
+            if (window.scrollY > 300) {
+                backToTopBtn.style.display = 'block';
+            } else {
+                backToTopBtn.style.display = 'none';
+            }
+        });
+
+        function editProfile() {
+            document.getElementById('editModal').style.display = 'block';
+        }
+
+        function closeEditModal() {
+            document.getElementById('editModal').style.display = 'none';
+        }
+
+        document.getElementById('editForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const user = JSON.parse(localStorage.getItem('user'));
+            user.name = document.getElementById('editName').value;
+            user.email = document.getElementById('editEmail').value;
+            localStorage.setItem('user', JSON.stringify(user));
+            
+            location.reload();
+        });
+
+        function changePassword() {
+            const newPassword = prompt('Enter new password (min 8 characters):');
+            if (newPassword && newPassword.length >= 8) {
+                alert('Password changed successfully!');
+            }
+        }
+
+        function deleteAccount() {
+            if (confirm('Are you sure you want to delete your account? This cannot be undone.')) {
+                localStorage.removeItem('user');
+                window.location.href = 'login.html';
+            }
+        }
+
+        function logout() {
+            if (confirm('Are you sure you want to logout?')) {
+                localStorage.removeItem('user');
+                google.accounts.id.disableAutoSelect();
+                window.location.href = 'index.html';
+            }
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('editModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+
+        // Newsletter form handler
+        document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for subscribing! Check your email for confirmation.');
+            this.reset();
+        });
+
+        // Load and display all messages from visitors
+        function loadMessages() {
+            const messagesList = document.getElementById('messagesList');
+            const storedMessages = JSON.parse(localStorage.getItem('visitorMessages') || '[]');
+            
+            if (storedMessages.length === 0) {
+                messagesList.innerHTML = '<p class="no-data">No messages yet</p>';
+                return;
+            }
+            
+            messagesList.innerHTML = storedMessages.map((msg, index) => `
+                <div class="message-card">
+                    <div class="message-header">
+                        <div class="message-info">
+                            <h4>${msg.name}</h4>
+                            <p class="message-email">📧 ${msg.email}</p>
+                            <span class="message-time">${new Date(msg.timestamp).toLocaleString()}</span>
+                        </div>
+                        <button class="delete-msg-btn" onclick="deleteMessage(${index})">✕</button>
+                    </div>
+                    <div class="message-content">
+                        <p>${msg.message}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function deleteMessage(index) {
+            const storedMessages = JSON.parse(localStorage.getItem('visitorMessages') || '[]');
+            storedMessages.splice(index, 1);
+            localStorage.setItem('visitorMessages', JSON.stringify(storedMessages));
+            loadMessages();
+        }
+
+        function clearAllMessages() {
+            if (confirm('Are you sure you want to delete all messages? This cannot be undone.')) {
+                localStorage.removeItem('visitorMessages');
+                loadMessages();
+                alert('All messages cleared');
+            }
+        }
+    </script>
+
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="https://unpkg.com/boxicons@2.1.1/dist/boxicons.js"></script>
+</body>
+</html>

@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - FPS SPRAY</title>
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <box-icon name='game' type='solid' color='#00FFFF' ></box-icon> FPS SPRAY<span>/></span>
+        </a>
+        <div class="menuToggle" onclick="toggleMenu()">
+        </div>
+        <ul class="navigation">
+            <li><a href="index.html" onclick="toggleMenu()">Home</a></li>
+            <li><a href="index.html#about" onclick="toggleMenu()">About</a></li>
+            <li><a href="shop.html" onclick="toggleMenu()">Shop</a></li>
+            <li><a href="index.html#merchandise" onclick="toggleMenu()">Merchandise</a></li>
+            <li><a href="index.html#contact" onclick="toggleMenu()">Contact</a></li>
+            <li><a href="login.html" class="nav-auth">Login</a></li>
+            <li><a href="register.html" class="nav-auth">Register</a></li>
+        </ul>
+    </nav>
+
+    <!-- Shop Section -->
+    <section class="shop" id="shop">
+        <div class="title">
+            <lord-icon
+                src="https://cdn.lordicon.com/hnblokts.json"
+                trigger="loop"
+                colors="primary:#00ffff,secondary:#ffffff"
+                style="width: 50px;height: 50px;">
+            </lord-icon>
+            <h2 class="title-text"><span>S</span>hop</h2>
+            <p>Professional editing products and services for creators and gamers</p>
+            <p class="order-instruction">📱 Click any product below to DM us on Instagram @fpsspray</p>
+            <!-- Category & Search Bar -->
+            <div class="category-bar" data-aos="fade-up">
+                <div class="categories" id="categories" role="tablist">
+                    <button class="category-btn active" data-category="all">All</button>
+                    <button class="category-btn" data-category="CC">CC</button>
+                    <button class="category-btn" data-category="SHAKES">SHAKES</button>
+                    <button class="category-btn" data-category="TRANSITION">TRANSITION</button>
+                    <button class="category-btn" data-category="TEXT">TEXT</button>
+                    <button class="category-btn" data-category="CLIPS">CLIPS</button>
+                    <button class="category-btn" data-category="OVERLAYS">OVERLAYS</button>
+                </div>
+                <div class="category-search">
+                    <input type="search" id="shopSearch" placeholder="Search products..." aria-label="Search products">
+                </div>
+            </div>
+        </div>
+
+        <div class="shop-container">
+            <!-- Product 1 -->
+            <div class="shop-card" data-category="CC" data-aos="zoom-in">
+                <div class="shop-image">
+                    <img src="media/merchandise/product1.jpg" alt="GIGGLE CC">
+                </div>
+                <div class="shop-info">
+                    <h3>GIGGLE CC</h3>
+                    <p>Professional giggle CC cinematic effects</p>
+                    <div class="shop-footer">
+                        <div class="price-section">
+                            <span class="original-price">Rs 120</span>
+                            <span class="discount-price">Rs 59</span>
+                            <span class="discount-badge">50% OFF</span>
+                        </div>
+                        <button class="order-btn" onclick="openOrderModal('GIGGLE CC', '59')">Order on Instagram</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="shop-card" data-category="TEXT" data-aos="zoom-in">
+                <div class="shop-image">
+                    <img src="media/products/perfect_glow_text_effect.jpg" alt="Thumbnail Design">
+                </div>
+                <div class="shop-info">
+                    <h3>PERFECT GLOW TEXT EFFECT</h3>
+                    <p>The text effect everyone wants</p>
+                    <div class="shop-footer">
+                        <div class="price-section">
+                            <span class="original-price">Rs 29</span>
+                            <span class="discount-price">Rs 19</span>
+                            <span class="discount-badge">34% OFF</span>
+                        </div>
+                        <button class="order-btn" onclick="openOrderModal('PERFECT GLOW TEXT EFFECT', '19')">Order on Instagram</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="shop-card" data-category="CLIPS" data-aos="zoom-in">
+                <div class="shop-image">
+                    <img src="media/merchandise/product3.jpg" alt="Short-Form Content">
+                </div>
+                <div class="shop-info">
+                    <h3>Short-Form Content Edit</h3>
+                    <p>Professional editing for Reels, TikToks, and Shorts</p>
+                    <div class="shop-footer">
+                        <div class="price-section">
+                            <span class="original-price">$39.99</span>
+                            <span class="discount-price">$19.99</span>
+                            <span class="discount-badge">50% OFF</span>
+                        </div>
+                        <button class="order-btn" onclick="openOrderModal('Short-Form Content Edit', '$19.99')">Order on Instagram</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="shop-card" data-category="TRANSITION" data-aos="zoom-in">
+                <div class="shop-image">
+                    <img src="media/merchandise/product4.jpg" alt="Cinematic Edit">
+                </div>
+                <div class="shop-info">
+                    <h3>Cinematic Video Edit</h3>
+                    <p>High-quality cinematic editing with color grading</p>
+                    <div class="shop-footer">
+                        <div class="price-section">
+                            <span class="original-price">$159.99</span>
+                            <span class="discount-price">$79.99</span>
+                            <span class="discount-badge">50% OFF</span>
+                        </div>
+                        <button class="order-btn" onclick="openOrderModal('Cinematic Video Edit', '$79.99')">Order on Instagram</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="shop-card" data-category="OVERLAYS" data-aos="zoom-in">
+                <div class="shop-image">
+                    <img src="media/merchandise/product5.jpg" alt="Overlay & Effects">
+                </div>
+                <div class="shop-info">
+                    <h3>Overlay & Effects Pack</h3>
+                    <p>Complete package of custom overlays and effects</p>
+                    <div class="shop-footer">
+                        <div class="price-section">
+                            <span class="original-price">$49.99</span>
+                            <span class="discount-price">$24.99</span>
+                            <span class="discount-badge">50% OFF</span>
+                        </div>
+                        <button class="order-btn" onclick="openOrderModal('Overlay & Effects Pack', '$24.99')">Order on Instagram</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="shop-card" data-category="CLIPS" data-aos="zoom-in">
+                <div class="shop-image">
+                    <img src="media/merchandise/product6.jpg" alt="Premium Edit Contract">
+                </div>
+                <div class="shop-info">
+                    <h3>Premium Edit Contract</h3>
+                    <p>Monthly contract for unlimited high-quality edits</p>
+                    <div class="shop-footer">
+                        <div class="price-section">
+                            <span class="original-price">$399.99</span>
+                            <span class="discount-price">$199.99</span>
+                            <span class="discount-badge">50% OFF</span>
+                        </div>
+                        <button class="order-btn" onclick="openOrderModal('Premium Edit Contract', '$199.99')">Order on Instagram</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeOrderModal()">&times;</span>
+            <h2>Order Confirmation</h2>
+            <p>Product: <strong id="modalProduct"></strong></p>
+            <p>Price: <strong id="modalPrice"></strong></p>
+            <div class="message-box">
+                <p>Copy this message and send it to our Instagram DM:</p>
+                <textarea id="messageText" readonly></textarea>
+                <button class="copy-btn" onclick="copyMessage()">📋 Copy Message</button>
+            </div>
+            <a href="https://instagram.com/fpsspray" target="_blank" class="dm-btn">💬 Go to Instagram DM</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        
+    </footer>
+
+    <!-- Policy Section -->
+    <section class="policy">
+        <h2 class="policy-title"><span>P</span>olicies & <span>D</span>isclaimer</h2>
+        <div class="policy-container">
+
+            <!-- Disclaimer -->
+            <div class="policy-card" data-aos="fade-up">
+                <div class="policy-icon">
+                    <lord-icon
+                        src="https://cdn.lordicon.com/hbigmpip.json"
+                        trigger="loop"
+                        colors="primary:#00ffff,secondary:#ffffff"
+                        style="width: 40px;height: 40px;">
+                    </lord-icon>
+                </div>
+                <h3>Disclaimer</h3>
+                <p>All editing assets (presets, CCs, shakes, transitions, text & masking presets) available on this website are original creations made by our team or built from scratch using inspiration only.</p>
+                <p>We do not resell or redistribute any third-party paid or copyrighted assets.</p>
+            </div>
+
+            <!-- Asset Usage Policy -->
+            <div class="policy-card" data-aos="fade-up">
+                <div class="policy-icon">
+                    <lord-icon
+                        src="https://cdn.lordicon.com/qhviklyi.json"
+                        trigger="loop"
+                        colors="primary:#00ffff,secondary:#ffffff"
+                        style="width: 40px;height: 40px;">
+                    </lord-icon>
+                </div>
+                <h3>Asset Usage Policy</h3>
+                <p>All assets are provided for personal and content-creation use only.</p>
+                <p>Redistribution, resale, or sharing of these files is strictly prohibited.</p>
+            </div>
+
+            <!-- Preview & Watermark Notice -->
+            <div class="policy-card" data-aos="fade-up">
+                <div class="policy-icon">
+                    <lord-icon
+                        src="https://cdn.lordicon.com/jmkrnbpx.json"
+                        trigger="loop"
+                        colors="primary:#00ffff,secondary:#ffffff"
+                        style="width: 40px;height: 40px;">
+                    </lord-icon>
+                </div>
+                <h3>Preview & Watermark Notice</h3>
+                <p>All preview videos and images shown on the website contain watermarks for protection.</p>
+                <p>After successful purchase, customers will receive full-quality files without any watermark.</p>
+            </div>
+
+            <!-- Delivery Policy -->
+            <div class="policy-card" data-aos="fade-up">
+                <div class="policy-icon">
+                    <lord-icon
+                        src="https://cdn.lordicon.com/wuvorxbv.json"
+                        trigger="loop"
+                        colors="primary:#00ffff,secondary:#ffffff"
+                        style="width: 40px;height: 40px;">
+                    </lord-icon>
+                </div>
+                <h3>Delivery Policy</h3>
+                <p><strong>Short Videos:</strong> Delivered within 4–5 working days</p>
+                <p><strong>Long Videos (5–6 minutes):</strong> Delivered within 8–9 working days</p>
+                <p>Delivery time may vary depending on workload or complexity of the request.</p>
+            </div>
+
+            <!-- Refund Policy -->
+            <div class="policy-card" data-aos="fade-up">
+                <div class="policy-icon">
+                    <lord-icon
+                        src="https://cdn.lordicon.com/kkoctvsn.json"
+                        trigger="loop"
+                        colors="primary:#00ffff,secondary:#ffffff"
+                        style="width: 40px;height: 40px;">
+                    </lord-icon>
+                </div>
+                <h3>Refund Policy</h3>
+                <p>No refunds are available after purchase due to the digital nature of our products.</p>
+                <p>If you face any issue, you can contact us through our official Instagram page, and we will try our best to fix the problem.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button onclick="scrollToTop()" class="back-to-top" id="backToTopBtn" title="Go to top">
+        <box-icon name='up-arrow-circle' type='solid' color='#00FFFF'></box-icon>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>FPS SPRAY</h3>
+                <p>Professional video editing and creative content solutions for gamers and creators.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/fpsspray" target="_blank"><img src="media/icon/instagram.png" alt="Instagram"></a>
+                    <a href="https://www.linkedin.com/in/smruti-ranjan-nayak/" target="_blank"><img src="media/icon/linkedin.png" alt="LinkedIn"></a>
+                    <a href="#" target="_blank"><img src="media/icon/facebook.png" alt="Facebook"></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="index.html#merchandise">Merchandise</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="shop.html">Editing Packages</a></li>
+                    <li><a href="index.html#contact">Contact Us</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get updates on new services</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 FPS SPRAY. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+            <p>Made with ❤️ by <a href="#">RIYAD</a></p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://unpkg.com/boxicons@2.1.1/dist/boxicons.js"></script>
+    <script src="https://cdn.lordicon.com/libs/mssddfmo/lord-icon-2.1.0.js"></script>
+    <script>
+        AOS.init();
+
+        function toggleMenu() {
+            const nav = document.querySelector('.navigation');
+            nav.classList.toggle('active');
+        }
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        window.addEventListener('scroll', function() {
+            const backToTopBtn = document.getElementById('backToTopBtn');
+            if (window.scrollY > 300) {
+                backToTopBtn.style.display = 'block';
+            } else {
+                backToTopBtn.style.display = 'none';
+            }
+        });
+
+        function openOrderModal(productName, price) {
+            const modal = document.getElementById('orderModal');
+            const messageText = document.getElementById('messageText');
+            
+            document.getElementById('modalProduct').textContent = productName;
+            document.getElementById('modalPrice').textContent = price;
+            
+            const message = `Hi! I want to order: ${productName} (${price}). Please let me know the process. Thanks!`;
+            messageText.value = message;
+            
+            modal.style.display = 'block';
+        }
+
+        function closeOrderModal() {
+            const modal = document.getElementById('orderModal');
+            modal.style.display = 'none';
+        }
+
+        function copyMessage() {
+            const messageText = document.getElementById('messageText');
+            messageText.select();
+            document.execCommand('copy');
+            
+            const btn = event.target;
+            const originalText = btn.textContent;
+            btn.textContent = '✓ Copied!';
+            btn.style.animation = 'glow 1s ease-in-out infinite';
+            setTimeout(() => {
+                btn.textContent = originalText;
+                btn.style.animation = '';
+            }, 2000);
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('orderModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+
+        // Newsletter form handler
+        document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for subscribing! Check your email for confirmation.');
+            this.reset();
+        });
+
+        // ========== ADVANCED ANIMATIONS FOR SHOP PAGE ==========
+        
+        // Product card stagger animation
+        const shopCards = document.querySelectorAll('.shop-card');
+        shopCards.forEach((card, index) => {
+            card.style.animation = `fadeInUp 0.6s ease-out ${index * 0.1}s backwards`;
+        });
+
+        // Category filtering and search
+        const categoryBtns = document.querySelectorAll('.category-btn');
+        const shopSearch = document.getElementById('shopSearch');
+
+        function applyFilter(category = 'all', query = '') {
+            const q = query.trim().toLowerCase();
+            shopCards.forEach(card => {
+                const cat = (card.dataset.category || '').toLowerCase();
+                const title = (card.querySelector('h3')?.textContent || '').toLowerCase();
+                const desc = (card.querySelector('p')?.textContent || '').toLowerCase();
+
+                const matchesCategory = category === 'all' || cat === category.toLowerCase();
+                const matchesQuery = q === '' || title.includes(q) || desc.includes(q);
+
+                if (matchesCategory && matchesQuery) {
+                    card.classList.remove('hidden');
+                    card.style.pointerEvents = '';
+                    card.style.opacity = '';
+                } else {
+                    card.classList.add('hidden');
+                    card.style.pointerEvents = 'none';
+                    card.style.opacity = '0';
+                }
+            });
+        }
+
+        // Wire up category buttons
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                categoryBtns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                const cat = this.dataset.category || 'all';
+                applyFilter(cat, shopSearch.value || '');
+            });
+        });
+
+        // Hover & keyboard-focus handling: toggle class to enlarge placeholder
+        const categoriesContainer = document.getElementById('categories');
+        const categoryBar = document.querySelector('.category-bar');
+        if (categoriesContainer && categoryBar) {
+            categoriesContainer.addEventListener('mouseenter', () => categoryBar.classList.add('hovered'));
+            categoriesContainer.addEventListener('mouseleave', () => categoryBar.classList.remove('hovered'));
+
+            // Keyboard accessibility: show enlarged placeholder when buttons are focused
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('focus', () => categoryBar.classList.add('hovered'));
+                btn.addEventListener('blur', () => {
+                    setTimeout(() => {
+                        if (!document.activeElement || !categoriesContainer.contains(document.activeElement)) {
+                            categoryBar.classList.remove('hovered');
+                        }
+                    }, 10);
+                });
+            });
+        }
+
+        // Debounce helper
+        function debounce(fn, wait = 250) {
+            let t;
+            return function(...args) {
+                clearTimeout(t);
+                t = setTimeout(() => fn.apply(this, args), wait);
+            };
+        }
+
+        // Search input
+        if (shopSearch) {
+            shopSearch.addEventListener('input', debounce(function(e) {
+                const activeBtn = document.querySelector('.category-btn.active');
+                const cat = activeBtn ? (activeBtn.dataset.category || 'all') : 'all';
+                applyFilter(cat, e.target.value);
+            }, 180));
+
+            // Clear search on Escape
+            shopSearch.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    this.value = '';
+                    const activeBtn = document.querySelector('.category-btn.active');
+                    const cat = activeBtn ? (activeBtn.dataset.category || 'all') : 'all';
+                    applyFilter(cat, '');
+                }
+            });
+        }
+
+        // Add glow effect on scroll
+        window.addEventListener('scroll', function() {
+            shopCards.forEach(card => {
+                const rect = card.getBoundingClientRect();
+                const isInView = rect.top < window.innerHeight && rect.bottom > 0;
+                if (isInView) {
+                    card.style.boxShadow = `0 0 ${20 + Math.sin(Date.now() / 500) * 10}px rgba(0, 255, 255, 0.3)`;
+                }
+            });
+        });
+
+        // Enhanced product hover effects
+        shopCards.forEach(card => {
+            card.addEventListener('mousemove', function(e) {
+                const rect = this.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                const rotateX = (y - centerY) / 10;
+                const rotateY = (centerX - x) / 10;
+                
+                this.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'perspective(1000px) rotateX(0) rotateY(0)';
+            });
+        });
+
+        // Policy card stagger
+        const policyCards = document.querySelectorAll('.policy-card');
+        policyCards.forEach((card, index) => {
+            card.style.animation = `slideInLeft 0.6s ease-out ${0.8 + index * 0.1}s backwards`;
+        });
+
+        // Add price animation
+        const prices = document.querySelectorAll('.discount-price');
+        prices.forEach(price => {
+            price.addEventListener('mouseenter', function() {
+                this.style.animation = 'bounce 0.5s ease-in-out';
+            });
+            this.addEventListener('animationend', function() {
+                this.style.animation = '';
+            });
+        });
+
+        // Modal open animation
+        const originalOpenModal = openOrderModal;
+        window.openOrderModal = function(productName, price) {
+            const modal = document.getElementById('orderModal');
+            const modalContent = modal.querySelector('.modal-content');
+            
+            originalOpenModal(productName, price);
+            modal.style.animation = 'fadeIn 0.3s ease-out';
+            modalContent.style.animation = 'scaleIn 0.3s cubic-bezier(0.34, 1.56, 0.64, 1)';
+        };
+
+        // Add ripple effect to buttons
+        const orderButtons = document.querySelectorAll('.order-btn');
+        orderButtons.forEach(button => {
+            button.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+                
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.style.position = 'absolute';
+                ripple.style.borderRadius = '50%';
+                ripple.style.background = 'rgba(255, 255, 255, 0.5)';
+                ripple.style.pointerEvents = 'none';
+                ripple.style.animation = 'ripple 0.6s ease-out';
+                
+                this.style.position = 'relative';
+                this.style.overflow = 'hidden';
+                this.appendChild(ripple);
+                
+                setTimeout(() => ripple.remove(), 600);
+            });
+        });
+
+        // Smooth scroll on load
+        if (window.location.hash) {
+            setTimeout(() => {
+                const target = document.querySelector(window.location.hash);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }, 100);
+        }
+
+        // Page transition effect
+        document.querySelectorAll('a').forEach(link => {
+            if (!link.href.includes('#') && !link.target && !link.href.includes('instagram')) {
+                link.addEventListener('click', function(e) {
+                    const href = this.href;
+                    if (!href.includes('http') || href.includes(window.location.hostname)) {
+                        e.preventDefault();
+                        document.body.style.opacity = '0';
+                        document.body.style.transition = 'opacity 0.3s ease-out';
+                        setTimeout(() => {
+                            window.location.href = href;
+                        }, 300);
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

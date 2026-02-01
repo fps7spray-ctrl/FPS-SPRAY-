@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FPS SPRAY - Professional gaming video editing and creative content solutions. High-quality montages, thumbnails, and cinematic edits for gamers and creators.">
+    <meta name="keywords" content="video editing, gaming montages, creative editing, FPS games, content creation">
+    <meta name="author" content="FPS SPRAY">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="FPS SPRAY - Professional Video Editing">
+    <meta property="og:description" content="Transform your gaming content with professional editing services">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#00FFFF">
+    <title>FPS SPRAY - Professional Gaming Video Editing Services</title>
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth.js"></script>
+</head>
+<body>
+    <nav>
+        <a href="#" class="logo">
+            <box-icon name='game' type='solid' color='#00FFFF' ></box-icon>FPS SPRAY<span>!</span>
+        </a>
+        <div class="menuToggle" onclick="toggleMenu()">
+        </div>
+        <ul class="navigation">
+            <li><a href="index.html" onclick="toggleMenu()">Home</a></li>
+            <li><a href="#about" onclick="toggleMenu()">About</a></li>
+            <li><a href="shop.html" onclick="toggleMenu()">Shop</a></li>
+            <li><a href="#merchandise" onclick="toggleMenu()">Merchandise</a></li>
+            <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            <li><a href="login.html" class="nav-auth">Login</a></li>
+            <li><a href="register.html" class="nav-auth">Register</a></li>
+
+        </ul>
+    </nav>
+    <section class="banner" id="banner">
+        <div class="content">
+            <h2>
+                High-Quality Editing That Brings Your Vision To Life
+            </h2>
+            <p>BY RIZPIE AND SHENZ
+            <div id="section10" class="demo">
+                <a href="#about"><span></span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- about  -->
+    <section class="about" id="about">
+        <div class="row" data-aos="zoom-out-down">
+            <div class="col50">
+                <!-- <h2 class="title-text"><box-icon name='user-rectangle' type='solid' color='#00ffff' ></box-icon>About <span>Us</span></h2> -->
+                <h2 class="title-text"><lord-icon
+                    src="https://cdn.lordicon.com/nocovwne.json"
+                    trigger="loop"
+                    colors="primary:#00ffff,secondary:#ffffff"
+                    stroke="66"
+                    style="width: 50px;height: 50px;margin-top: -10px;">
+                </lord-icon>About <span>Us</span></h2>
+                <p>FPS SPRAY is a dedicated creative editing studio specializing in high-quality visual content for gamers, content creators, and digital brands. We provide professional editing services through structured contracts, ensuring reliability, consistency, and premium output for every client. Alongside our paid services, we also offer select free edits to support emerging creators and strengthen the creative community.
+
+Our core focus is transforming raw gameplay and media into polished, high-impact visuals that capture attention and elevate online presence. From FPS gaming montages and cinematic edits to short-form content, reels, thumbnails, and promotional visuals, FPS SPRAY combines technical precision with creative storytelling.
+
+We operate with a client-first approach, maintaining clear communication, defined timelines, and professional workflows. Every project—large or small—is handled with the same level of detail, performance optimization, and visual consistency. Our editing style emphasizes clean transitions, synced effects, smooth pacing, and modern aesthetics that match today’s fast-moving digital platforms.
+
+What We Offer
+
+Professional Edit Contracts for individuals, teams, and brands
+
+Paid Premium Edits with guaranteed quality and delivery
+
+Free Edits for selected creators and community projects
+
+FPS Gaming Montages & Highlights
+
+Cinematic & Story-Driven Edits
+
+Short-Form Content (Reels, Shorts, TikToks)
+
+Thumbnails, Overlays & Visual Assets
+
+Our Vision
+
+FPS SPRAY aims to become a trusted editing partner for creators who value consistency, speed, and professional standards. We believe great editing is not just about effects—it’s about timing, clarity, and impact. Our goal is to help creators grow, brands convert, and content perform better across all platforms.
+            </div>
+            <div class="col50">
+                <div class="imgBx">
+                    <img src="media/ab.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ------ -->
+
+
+    <!-- ganes -->
+    <section id="games" class="game">
+        <div class="title">
+            <lord-icon
+                src="https://cdn.lordicon.com/ibgjiwvi.json"
+                trigger="loop"
+                colors="primary:#00ffff,secondary:#ffffff"
+                style="width: 50px;height: 50px;">
+            </lord-icon>
+            <h2 class="title-text"><span>G</span>ames</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam fugiat nemo qui.</p>
+        </div>
+        <div class="content">
+            <div class="box" data-aos="flip-left">
+                <div class="imgBx">
+                    <img src="media/games/bgmi.jpg" alt="">
+                </div>
+                <div class="text">
+                    <h3>Battlegrounds Mobile India</h3>
+                </div>
+            </div>
+            <div class="box" data-aos="flip-right">
+                <div class="imgBx">
+                    <img src="media/games/cod.jpg" alt="">
+                </div>
+                <div class="text">
+                    <h3>Call Of Duty:Mobile</h3>
+                </div>
+            </div>
+            <div class="box" data-aos="flip-left">
+                <div class="imgBx">
+                    <img src="media/games/minecraft.jpg" alt="">
+                </div>
+                <div class="text">
+                    <h3>Minecraft</h3>
+                </div>
+            </div>
+            <div class="box" data-aos="flip-right">
+                <div class="imgBx">
+                    <img src="media/games/lords.png" alt="">
+                </div>
+                <div class="text">
+                    <h3>Lords Mobile</h3>
+                </div>
+            </div>
+            <div class="box" data-aos="flip-left">
+                <div class="imgBx">
+                    <img src="media/games/pokemon.jpg" alt="">
+                </div>
+                <div class="text">
+                    <h3>Pokemob Unite</h3>
+                </div>
+            </div>
+            <div class="box" data-aos="flip-right">
+                <div class="imgBx">
+                    <img src="media/games/freefire.jpg" alt="">
+                </div>
+                <div class="text">
+                    <h3>Garena Free Fire</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+    <!-- ----- -->
+
+    <!-- merchandise  -->
+    <section class="merchandise" id="merchandise">
+        <div class="title">
+            <lord-icon
+                src="https://cdn.lordicon.com/ippkhukl.json"
+                trigger="loop"
+                colors="primary:#00ffff,secondary:#ffffff"
+                style="width: 50px;height: 50px;">
+            </lord-icon>
+            <h2 class="title-text">Gaming <span>Merchandise</span></h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam fugiat nemo qui.</p>
+        </div>
+        <div class="content">
+            <div class="box box-1" data-aos="zoom-out-down">
+                <div class="imgBx">
+                    <img src="media/merchandise/streak-hoodie.jpg" alt="">
+                </div>
+                <div class="text">
+                    <h3>Hoodies</h3>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illo neque debitis vel aut nam voluptatibus veniam quam deserunt dicta soluta?</p>
+                </div>
+                <a href="#" class="know">Know More</a>
+            </div>
+            <div class="box box-2" data-aos="zoom-out-down">
+                <div class="imgBx">
+                    <img src="media/merchandise/mask.jpg" alt="">
+                </div>
+                <div class="text">
+                    <h3>Mask</h3>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illo neque debitis vel aut nam voluptatibus veniam quam deserunt dicta soluta?</p>
+                </div>
+                <a href="#" class="know">Know More</a>
+            </div>
+            <div class="box box-3" data-aos="zoom-out-down">
+                <div class="imgBx">
+                    <img src="media/merchandise/mobile-collabs.jpg" alt="">
+                </div>
+                <div class="text">
+                    <h3>T-shirts</h3>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illo neque debitis vel aut nam voluptatibus veniam quam deserunt dicta soluta?</p>
+                </div>
+                <a href="#" class="know">Know More</a>
+            </div>
+    </section>
+    <!-- ----- -->
+
+
+    <!-- contact  -->
+    <section class="contact" id="contact">
+        <div class="content">
+            <div class="text">
+                <h3>Send Us A Message</h3>
+                <p>Have a question or project in mind? Contact us and we'll get back to you as soon as possible!</p>
+            </div>
+            <div class="contactForm">
+                <form id="contactForm" action="https://formspree.io/f/mzdrndgj" method="POST">
+                    <div class="row100">
+                        <div class="inputBox50">
+                            <input type="text" name="fullname" id="contactName" placeholder="Full Name" required>
+                        </div>
+                        <div class="inputBox50">
+                            <input type="email" name="email" id="contactEmail" placeholder="Email Address" required>
+                        </div>
+                    </div>
+                    <div class="row100">
+                        <div class="inputBox100">
+                            <textarea name="message" id="contactMessage" placeholder="Message" required></textarea>
+                        </div>
+                    </div>
+                    <div class="row100">
+                        <div class="inputBox100">
+                            <input type="submit" value="Send">
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="social">
+                <li><a href="https://www.linkedin.com/in/smruti-ranjan-nayak/"><img src="media/icon/linkedin.png" alt=""></a></li>
+               <li><a href="https://www.instagram.com/fpsspray/"><img src="media/icon/instagram.png" alt=""></a></li>
+                <li><a href="#"><img src="media/icon/facebook.png" alt=""></a></li>
+            </div>
+        </div>
+        
+    </section>
+    <!-- ----- -->
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="title">
+            <lord-icon
+                src="https://cdn.lordicon.com/ihyaooze.json"
+                trigger="loop"
+                colors="primary:#00ffff,secondary:#ffffff"
+                style="width: 50px;height: 50px;">
+            </lord-icon>
+            <h2 class="title-text">Frequently Asked <span>Questions</span></h2>
+            <p>Find answers to common questions about our services and editing packages</p>
+        </div>
+        <div class="faq-content">
+            <div class="faq-item" data-aos="fade-up">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h4>What editing services do you offer?</h4>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>We offer a wide range of video editing services including FPS gaming montages, cinematic edits, short-form content (Reels, Shorts, TikToks), thumbnails, overlays, and custom edit contracts for content creators and brands.</p>
+                </div>
+            </div>
+            <div class="faq-item" data-aos="fade-up">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h4>How long does it take to edit a video?</h4>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Turnaround time depends on the project complexity. For standard edits, we typically deliver within 4-9 working days. Custom contracts may have different timelines based on the agreement. Rush editing is available upon request.</p>
+                </div>
+            </div>
+            <div class="faq-item" data-aos="fade-up">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h4>Can I request custom editing styles?</h4>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Absolutely! We customize our editing approach based on your brand identity and preferences. Contact us to discuss your specific style requirements and we'll create edits that match your vision perfectly.</p>
+                </div>
+            </div>
+            <div class="faq-item" data-aos="fade-up">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h4>What are your payment methods?</h4>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Orders are placed through Instagram Direct Messages (@fpsspray) for product purchases. We accept payments through various methods. Custom contracts can be discussed directly with our team for flexible payment arrangements.</p>
+                </div>
+            </div>
+            <div class="faq-item" data-aos="fade-up">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h4>Do you offer free edits?</h4>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes! We offer free edits to selected emerging creators to support the community. If you're interested, reach out to us on Instagram and we'll review your request.</p>
+                </div>
+            </div>
+            <div class="faq-item" data-aos="fade-up">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <h4>What about refunds?</h4>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>All sales are final with no refunds. However, we're committed to your satisfaction. If you're unhappy with the final product, please contact us within 48 hours and we'll work with you to make revisions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="title">
+            <lord-icon
+                src="https://cdn.lordicon.com/tznbhlbx.json"
+                trigger="loop"
+                colors="primary:#00ffff,secondary:#ffffff"
+                style="width: 50px;height: 50px;">
+            </lord-icon>
+            <h2 class="title-text">What Our Clients <span>Say</span></h2>
+            <p>Trusted by creators and brands worldwide</p>
+        </div>
+        <div class="testimonials-content">
+            <div class="testimonial-card" data-aos="fade-up">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"FPS SPRAY transformed my gaming videos into cinematic masterpieces! The editing quality is professional and the turnaround time is incredibly fast. Highly recommended!"</p>
+                <div class="testimonial-author">
+                    <div class="author-info">
+                        <h4>Akshay Pro</h4>
+                        <p>Gaming Content Creator</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card" data-aos="fade-up">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"Working with FPS SPRAY for our brand content has been a game-changer. Their creative editing style perfectly matches our brand identity and engagement has increased significantly."</p>
+                <div class="testimonial-author">
+                    <div class="author-info">
+                        <h4>Sarah Khan</h4>
+                        <p>Digital Marketing Manager</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card" data-aos="fade-up">
+                <div class="testimonial-text">"The attention to detail is unmatched. Every video comes back perfectly edited with smooth transitions and crisp effects. Best investment for my channel!"</p>
+                <div class="stars">★★★★★</div>
+                <div class="testimonial-author">
+                    <div class="author-info">
+                        <h4>RaidenGamer</h4>
+                        <p>Twitch Streamer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card" data-aos="fade-up">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"Exceptional service from start to finish. The team understood my vision immediately and delivered exactly what I needed. Looking forward to many more projects!"</p>
+                <div class="testimonial-author">
+                    <div class="author-info">
+                        <h4>Priya Verma</h4>
+                        <p>Independent YouTuber</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button onclick="scrollToTop()" class="back-to-top" id="backToTopBtn" title="Go to top">
+        <box-icon name='up-arrow-circle' type='solid' color='#00FFFF'></box-icon>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>FPS SPRAY</h3>
+                <p>Professional video editing and creative content solutions for gamers and creators.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/fpsspray" target="_blank"><img src="media/icon/instagram.png" alt="Instagram"></a>
+                    <a href="https://www.linkedin.com/in/smruti-ranjan-nayak/" target="_blank"><img src="media/icon/linkedin.png" alt="LinkedIn"></a>
+                    <a href="#" target="_blank"><img src="media/icon/facebook.png" alt="Facebook"></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#banner">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="#merchandise">Merchandise</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="shop.html">Editing Packages</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get updates on new services</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 FPS SPRAY. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+            <p>Made with ❤️ by <a href="#">RIYAD</a></p>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/boxicons@2.1.1/dist/boxicons.js"></script>
+    <script src="https://cdn.lordicon.com/libs/mssddfmo/lord-icon-2.1.0.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!-- Firebase Config -->
+    <script src="js/firebase-config.js"></script>
+    <script>
+        AOS.init({
+            offset: 300,
+            duration: 2000,
+        });
+    </script>
+    <script type="text/javascript">
+        window.addEventListener('scroll',function(){
+            const header = document.querySelector('nav');
+            header.classList.toggle("sticky",window.scrollY > 0);
+            
+            // Show/hide back to top button
+            const backToTopBtn = document.getElementById('backToTopBtn');
+            if (window.scrollY > 300) {
+                backToTopBtn.style.display = 'block';
+            } else {
+                backToTopBtn.style.display = 'none';
+            }
+        })
+        
+        function toggleMenu(){
+            const menuToggle = document.querySelector('.menuToggle');
+            const navigation = document.querySelector('.navigation');
+            menuToggle.classList.toggle('active')
+            navigation.classList.toggle('active')
+        }
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Newsletter form handler
+        document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for subscribing! Check your email for confirmation.');
+            this.reset();
+        });
+
+        // ========== ADVANCED ANIMATIONS & EFFECTS ==========
+        
+        // Parallax scroll effect
+        window.addEventListener('scroll', function() {
+            const parallaxElements = document.querySelectorAll('[data-parallax]');
+            parallaxElements.forEach(el => {
+                const scrollPosition = window.scrollY;
+                el.style.transform = `translateY(${scrollPosition * 0.5}px)`;
+            });
+        });
+
+        // Mouse tracking glow effect on cards
+        const cards = document.querySelectorAll('.shop-card, .policy-card, .testimonial-card');
+        cards.forEach(card => {
+            card.addEventListener('mousemove', function(e) {
+                const rect = this.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                this.style.setProperty('--mouse-x', x + 'px');
+                this.style.setProperty('--mouse-y', y + 'px');
+            });
+        });
+
+        // Animated counter for stats
+        function animateCounter(element, target, duration = 2000) {
+            let current = 0;
+            const increment = target / (duration / 16);
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target;
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current);
+                }
+            }, 16);
+        }
+
+        // Observe elements and animate on scroll
+        const observerOptions = {
+            threshold: 0.3,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeInUp 0.6s ease-out forwards';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animated elements
+        document.querySelectorAll('.shop-card, .policy-card, .testimonial-card, .stat-card').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add ripple effect to buttons
+        document.querySelectorAll('button, .btn, input[type="submit"]').forEach(button => {
+            button.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+                
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.style.position = 'absolute';
+                ripple.style.borderRadius = '50%';
+                ripple.style.background = 'rgba(255, 255, 255, 0.5)';
+                ripple.style.pointerEvents = 'none';
+                ripple.style.animation = 'ripple 0.6s ease-out';
+                
+                this.style.position = 'relative';
+                this.style.overflow = 'hidden';
+                this.appendChild(ripple);
+                
+                setTimeout(() => ripple.remove(), 600);
+            });
+        });
+
+        // Dynamic text reveal on scroll
+        const textElements = document.querySelectorAll('h1, h2, h3, p');
+        textElements.forEach((el, index) => {
+            el.style.opacity = '0';
+            el.style.animation = `fadeInUp 0.6s ease-out ${index * 0.05}s forwards`;
+        });
+
+        // Page transition animations
+        document.querySelectorAll('a').forEach(link => {
+            if (!link.href.includes('#') && !link.target) {
+                link.addEventListener('click', function(e) {
+                    const href = this.href;
+                    if (!href.includes('http') || href.includes(window.location.hostname)) {
+                        e.preventDefault();
+                        document.body.style.opacity = '0';
+                        document.body.style.transition = 'opacity 0.3s ease-out';
+                        setTimeout(() => {
+                            window.location.href = href;
+                        }, 300);
+                    }
+                });
+            }
+        });
+
+        // Add loading state to forms
+        document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', function(e) {
+                const submitBtn = this.querySelector('input[type="submit"], button[type="submit"]');
+                if (submitBtn) {
+                    submitBtn.disabled = true;
+                    submitBtn.style.opacity = '0.6';
+                    submitBtn.style.cursor = 'not-allowed';
+                }
+            });
+        });
+
+        // Add hover lift effect to clickable elements
+        document.querySelectorAll('button, a, .box, .card').forEach(el => {
+            el.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+            });
+            el.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Lazy load images with fade effect
+        const images = document.querySelectorAll('img');
+        const imageObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const img = entry.target;
+                    img.style.opacity = '0';
+                    img.onload = () => {
+                        img.style.transition = 'opacity 0.6s ease-out';
+                        img.style.opacity = '1';
+                    };
+                    observer.unobserve(img);
+                }
+            });
+        });
+        images.forEach(img => imageObserver.observe(img));
+
+        // FAQ Toggle functionality
+        function toggleFAQ(element) {
+            const faqItem = element.parentElement;
+            faqItem.classList.toggle('active');
+            
+            // Close other open items
+            document.querySelectorAll('.faq-item.active').forEach(item => {
+                if (item !== faqItem) {
+                    item.classList.remove('active');
+                }
+            });
+        }
+
+        // Contact form - save messages to localStorage
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('contactName').value;
+            const email = document.getElementById('contactEmail').value;
+            const message = document.getElementById('contactMessage').value;
+            
+            // Save to localStorage for dashboard
+            const storedMessages = JSON.parse(localStorage.getItem('visitorMessages') || '[]');
+            storedMessages.unshift({
+                name: name,
+                email: email,
+                message: message,
+                timestamp: new Date().toISOString()
+            });
+            localStorage.setItem('visitorMessages', JSON.stringify(storedMessages));
+            
+            // Submit to Formspree via AJAX so we can clear the form and show confirmation
+            fetch(this.action, {
+                method: 'POST',
+                body: new FormData(this),
+                headers: {
+                    'Accept': 'application/json'
+                }
+            }).then(response => {
+                if (response.ok) {
+                    alert('Thank you! Your message has been sent. We\'ll get back to you soon!');
+                    document.getElementById('contactForm').reset();
+                } else {
+                    alert('There was an error sending your message. Please try again.');
+                }
+            }).catch(error => {
+                alert('Error: ' + error.message);
+            });
+        });
+    </script>
+</body>
+</html>
